@@ -1,4 +1,5 @@
 # Hi, I'm Yelayou 👋
+*(pronounced yeh-lah-yoo)*
 
 Full-stack engineer based in Toronto, building products at the intersection of AI and real-world workflows.
 
@@ -10,7 +11,7 @@ Full-stack engineer based in Toronto, building products at the intersection of A
 
 ## 🛠 Tech I work with
 
-**Languages:** TypeScript · Python · HTML/CSS  
+**Languages:** C# · TypeScript · Python · Java · HTML/CSS  
 **Frontend:** Next.js · React  
 **Backend:** Node.js · REST APIs · Supabase (Postgres)  
 **AI/ML:** Anthropic Claude · Vercel AI SDK  
