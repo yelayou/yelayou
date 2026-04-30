@@ -30,7 +30,6 @@ Full-stack engineer based in Toronto, building products at the intersection of A
 **Backend & APIs**
 
 [![Nodejs](https://img.shields.io/badge/-Nodejs-3C873A?style=flat-square&labelColor=black&logo=node.js)](https://nodejs.dev/)
-[![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&labelColor=black&logo=Django)](https://www.djangoproject.com/)
 [![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&labelColor=black&logo=graphql)](https://graphql.org/)
 [![Swagger](https://img.shields.io/badge/-Swagger-85EA2D?style=flat-square&labelColor=black&logo=Swagger)](https://swagger.io/)
 [![npm](https://img.shields.io/badge/-NPM-CB3837?style=flat-square&labelColor=black&logo=npm)](https://npmjs.com/)
@@ -46,7 +45,6 @@ Full-stack engineer based in Toronto, building products at the intersection of A
 [![Amazon AWS](https://img.shields.io/badge/-Amazon_AWS-232F3E?style=flat-square&labelColor=black&logo=AmazonAWS)](https://aws.amazon.com/)
 [![Google Cloud](https://img.shields.io/badge/-Google_Cloud-4285F4?style=flat-square&labelColor=black&logo=GoogleCloud)](https://cloud.google.com/docs)
 [![Microsoft](https://img.shields.io/badge/-Microsoft_Azure-0078D4?style=flat-square&labelColor=black&logo=microsoftazure)](https://azure.microsoft.com/)
-[![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=flat-square&labelColor=black&logo=Netlify)](http://docs.netlify.com/)
 [![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&labelColor=black&logo=vercel)](https://vercel.com/)
 [![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&labelColor=black&logo=Docker)](https://www.docker.com/)
 [![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-A22846?style=flat-square&labelColor=black&logo=RaspberryPi)](https://www.raspberrypi.com/)
@@ -65,14 +63,12 @@ Full-stack engineer based in Toronto, building products at the intersection of A
 [![Atlassian](https://img.shields.io/badge/-Atlassian-0052CC?style=flat-square&labelColor=black&logo=Atlassian)](https://www.atlassian.com/software)
 [![Notion](https://img.shields.io/badge/-Notion-000000?style=flat-square&labelColor=black&logo=Notion)](https://www.notion.so/about)
 [![Slack](https://img.shields.io/badge/-Slack-4A154B?style=flat-square&labelColor=black&logo=Slack)](https://slack.com/)
-[![MailChimp](https://img.shields.io/badge/-MailChimp-FFE01B?style=flat-square&labelColor=black&logo=MailChimp)](https://mailchimp.com/)
 [![Trello](https://img.shields.io/badge/-Trello-0052CC?style=flat-square&labelColor=black&logo=trello)](https://trello.com/)
 [![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&labelColor=black&logo=figma)](https://www.figma.com/)
 
 **Learning Platforms**
 
 [![freeCodeCamp](https://img.shields.io/badge/-freeCodeCamp-0A0A23?style=flat-square&labelColor=black&logo=freeCodeCamp)](https://www.freecodecamp.org)
-[![Codecademy](https://img.shields.io/badge/-Codecademy-1F4056?style=flat-square&labelColor=black&logo=Codecademy)](https://www.codecademy.com/catalog)
 [![PluralSight](https://img.shields.io/badge/-PluralSight-F15B2A?style=flat-square&labelColor=black&logo=PluralSight)](https://www.pluralsight.com/)
 [![Udemy](https://img.shields.io/badge/-Udemy-EC5252?style=flat-square&labelColor=black&logo=Udemy)](https://www.udemy.com/)
 
