@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Yelayou 👋
 
-<!--
-**yelayou/yelayou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer based in Toronto, building products at the intersection of AI and real-world workflows.
 
-Here are some ideas to get you started:
+## 🚀 What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Pronto](https://github.com/yelayou/pronto)** — On-demand rides & package delivery across the GTA, dispatched entirely via WhatsApp. No app, no customer-facing UI — just a Claude AI agent guiding customers through booking and a single human dispatcher running the fleet.
+
+> Stack: Next.js 14 · TypeScript · Twilio · Anthropic Claude · Supabase · Google Maps · QStash · Vercel
+
+## 🛠 Tech I work with
+
+**Languages:** TypeScript · Python · HTML/CSS  
+**Frontend:** Next.js · React  
+**Backend:** Node.js · REST APIs · Supabase (Postgres)  
+**AI/ML:** Anthropic Claude · Vercel AI SDK  
+**Infra & Tools:** GitHub Actions · Vercel · Upstash QStash · Twilio · Google Maps Platform  
+
+## 📬 Connect
+
+- LinkedIn: [in/yelayou](https://linkedin.com/in/yelayou)
+- Email: yelayou@gmail.com
