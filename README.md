@@ -1,78 +1,49 @@
 # Hi, I'm Yelayou 👋
 *(pronounced yeh-lah-yoo)*
 
-Full-stack engineer based in Toronto, building products at the intersection of AI and real-world workflows.
+Full Stack Software Engineer based in Toronto. 15+ years across development, product ownership and systems analysis. Open to new opportunities.
 
-## 🚀 What I'm building
+🌐 **[yelayou.co](https://www.yelayou.co)** · 💼 [LinkedIn](https://linkedin.com/in/yelayou) · ✉️ hello@yelayou.co
 
-**[Pronto](https://github.com/yelayou/pronto)** — On-demand rides & package delivery across the GTA, dispatched entirely via WhatsApp. No app, no customer-facing UI — just a Claude AI agent guiding customers through booking and a single human dispatcher running the fleet.
+## 🚀 Projects
 
-> Stack: Next.js 14 · TypeScript · Twilio · Anthropic Claude · Supabase · Google Maps · QStash · Vercel
+- **[Dutchi](https://www.dutchi.app)**: splits shared expenses and settles a group with the fewest payments. Spring Boot REST API with Spring Security, PostgreSQL and Flyway; React + TypeScript front end.
+- **[Pronto](https://github.com/yelayou/pronto)**: rides and package delivery across the GTA, booked entirely over WhatsApp. A Claude agent handles booking; Next.js, Twilio, Supabase and QStash.
+- **[Should I Weather](https://github.com/yelayou/should-i-weather)**: AI weather app that answers "Should I…?" from the live forecast. React, Spring Boot and PostgreSQL. Obsidi Academy capstone.
+- **[FX Position Dashboard](https://yelayou.github.io/fx-position-dashboard/)**: hedging dashboard with linked charts and a zoomable rate view. React, TypeScript and Apache ECharts.
 
 ## 🛠 Tech I work with
 
 **Languages**
 
-[![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&labelColor=black&logo=typescript)](https://www.typescriptlang.org/)
-[![html5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&labelColor=black&logo=html5)](https://developer.mozilla.org/en-US/docs/Glossary/HTML5)
-[![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&labelColor=black&logo=javascript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&labelColor=black&logo=csharp)](https://learn.microsoft.com/en-us/dotnet/csharp/)
-[![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&labelColor=black&logo=python)](https://www.python.org/)
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&labelColor=black&logo=openjdk)
+![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&labelColor=black&logo=dotnet)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&labelColor=black&logo=typescript)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&labelColor=black&logo=javascript)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&labelColor=black&logo=postgresql)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&labelColor=black&logo=python)
 
-**Frontend**
+**Frameworks**
 
-[![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&labelColor=black&logo=next.js)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&labelColor=black&logo=react)](https://react.dev/)
-[![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&labelColor=black&logo=angular)](https://angular.io/)
-[![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&labelColor=black&logo=Bootstrap)](https://bootstrap.com/)
-[![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&labelColor=black&logo=tailwindcss)](https://tailwindcss.com/)
+![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&labelColor=black&logo=springboot)
+![ASP.NET Core](https://img.shields.io/badge/-ASP.NET_Core-512BD4?style=flat-square&labelColor=black&logo=dotnet)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&labelColor=black&logo=react)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&labelColor=black&logo=nextdotjs)
+![Node.js](https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&labelColor=black&logo=nodedotjs)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&labelColor=black&logo=tailwindcss)
 
-**Backend & APIs**
+**Data**
 
-[![Nodejs](https://img.shields.io/badge/-Nodejs-3C873A?style=flat-square&labelColor=black&logo=node.js)](https://nodejs.dev/)
-[![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&labelColor=black&logo=graphql)](https://graphql.org/)
-[![Swagger](https://img.shields.io/badge/-Swagger-85EA2D?style=flat-square&labelColor=black&logo=Swagger)](https://swagger.io/)
-[![npm](https://img.shields.io/badge/-NPM-CB3837?style=flat-square&labelColor=black&logo=npm)](https://npmjs.com/)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&labelColor=black&logo=postgresql)
+![SQL Server](https://img.shields.io/badge/-SQL_Server-CC2927?style=flat-square&labelColor=black)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&labelColor=black&logo=mysql)
+![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&labelColor=black&logo=supabase)
 
-**Databases**
+**Cloud, DevOps & AI**
 
-[![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&labelColor=black&logo=PostgreSQL)](https://www.postgresql.org/)
-[![MongoDB](https://img.shields.io/badge/-MongoDB-13aa52?style=flat-square&labelColor=black&logo=mongodb)](https://www.mongodb.com/)
-[![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&labelColor=black&logo=supabase)](https://supabase.com/)
-
-**Cloud & DevOps**
-
-[![Amazon AWS](https://img.shields.io/badge/-Amazon_AWS-232F3E?style=flat-square&labelColor=black&logo=AmazonAWS)](https://aws.amazon.com/)
-[![Google Cloud](https://img.shields.io/badge/-Google_Cloud-4285F4?style=flat-square&labelColor=black&logo=GoogleCloud)](https://cloud.google.com/docs)
-[![Microsoft](https://img.shields.io/badge/-Microsoft_Azure-0078D4?style=flat-square&labelColor=black&logo=microsoftazure)](https://azure.microsoft.com/)
-[![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&labelColor=black&logo=vercel)](https://vercel.com/)
-[![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&labelColor=black&logo=Docker)](https://www.docker.com/)
-[![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-A22846?style=flat-square&labelColor=black&logo=RaspberryPi)](https://www.raspberrypi.com/)
-
-**Dev Tools**
-
-[![git](https://img.shields.io/badge/-Git-F05032?style=flat-square&labelColor=black&logo=git)](https://git-scm.com/)
-[![GitHub actions](https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&labelColor=black&logo=github-actions)](https://github.com/features/actions)
-[![Prettier](https://img.shields.io/badge/-Prettier-F7B93E?style=flat-square&labelColor=black&logo=prettier)](https://prettier.io/)
-[![Replit](https://img.shields.io/badge/-Replit-667881?style=flat-square&labelColor=black&logo=Replit)](https://replit.com/)
-[![CodePen](https://img.shields.io/badge/-CodePen-000000?style=flat-square&labelColor=black&logo=CodePen)](https://codepen.io/)
-[![macOS](https://img.shields.io/badge/-macOS-000000?style=flat-square&labelColor=black&logo=macOS)](https://www.apple.com/macos/)
-
-**Productivity & Project Management**
-
-[![Atlassian](https://img.shields.io/badge/-Atlassian-0052CC?style=flat-square&labelColor=black&logo=Atlassian)](https://www.atlassian.com/software)
-[![Notion](https://img.shields.io/badge/-Notion-000000?style=flat-square&labelColor=black&logo=Notion)](https://www.notion.so/about)
-[![Slack](https://img.shields.io/badge/-Slack-4A154B?style=flat-square&labelColor=black&logo=Slack)](https://slack.com/)
-[![Trello](https://img.shields.io/badge/-Trello-0052CC?style=flat-square&labelColor=black&logo=trello)](https://trello.com/)
-[![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&labelColor=black&logo=figma)](https://www.figma.com/)
-
-**Learning Platforms**
-
-[![freeCodeCamp](https://img.shields.io/badge/-freeCodeCamp-0A0A23?style=flat-square&labelColor=black&logo=freeCodeCamp)](https://www.freecodecamp.org)
-[![PluralSight](https://img.shields.io/badge/-PluralSight-F15B2A?style=flat-square&labelColor=black&logo=PluralSight)](https://www.pluralsight.com/)
-[![Udemy](https://img.shields.io/badge/-Udemy-EC5252?style=flat-square&labelColor=black&logo=Udemy)](https://www.udemy.com/)
-
-## 📬 Connect
-
-- LinkedIn: [in/yelayou](https://linkedin.com/in/yelayou)
-- Email: yelayou@gmail.com
+![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&labelColor=black)
+![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&labelColor=black)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&labelColor=black&logo=docker)
+![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&labelColor=black&logo=githubactions)
+![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&labelColor=black&logo=vercel)
+![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square&labelColor=black&logo=claude)
