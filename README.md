@@ -1,7 +1,7 @@
 # Hi, I'm Yelayou 👋
 *(pronounced yeh-lah-yoo)*
 
-Full Stack Software Engineer based in Toronto. 15+ years across development, product ownership and systems analysis. Open to new opportunities.
+Full-stack engineer based in Toronto, building products at the intersection of AI and real-world workflows.
 
 🌐 **[yelayou.co](https://www.yelayou.co)** · 💼 [LinkedIn](https://linkedin.com/in/yelayou) · ✉️ hello@yelayou.co
 
@@ -9,8 +9,6 @@ Full Stack Software Engineer based in Toronto. 15+ years across development, pro
 
 - **[Dutchi](https://www.dutchi.app)**: splits shared expenses and settles a group with the fewest payments. Spring Boot REST API with Spring Security, PostgreSQL and Flyway; React + TypeScript front end.
 - **[Pronto](https://github.com/yelayou/pronto)**: rides and package delivery across the GTA, booked entirely over WhatsApp. A Claude agent handles booking; Next.js, Twilio, Supabase and QStash.
-- **[Should I Weather](https://github.com/yelayou/should-i-weather)**: AI weather app that answers "Should I…?" from the live forecast. React, Spring Boot and PostgreSQL. Obsidi Academy capstone.
-- **[FX Position Dashboard](https://yelayou.github.io/fx-position-dashboard/)**: hedging dashboard with linked charts and a zoomable rate view. React, TypeScript and Apache ECharts.
 
 ## 🛠 Tech I work with
 
